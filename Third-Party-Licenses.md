@@ -26,10 +26,12 @@
 | Apache 2.0 | commons-codec:commons-codec:1.4| http://commons.apache.org/codec/| 
 | Apache 2.0 |commons-logging:commons-logging:1.1.1 | http://commons.apache.org/logging| 
 | Apache 2.0 |org.apache.commons:commons-compress:1.8.1 | http://commons.apache.org/proper/commons-compress/| 
-| Apache 2.0 | | | 
-| Apache 2.0 | | | 
-| Apache 2.0 | | | 
-| Apache 2.0 | | | 
-| Apache 2.0 | | | 
-| Apache 2.0 | | | 
-| Apache 2.0 | | | 
+| Apache 2.0 |org.apache.httpcomponents:httpclient:4.1.1 | http://hc.apache.org/httpcomponents-client| 
+| Apache 2.0 |org.apache.httpcomponents:httpcore:4.1 |http://hc.apache.org/httpcomponents-core-ga/ | 
+| Apache 2.0 |org.apache.httpcomponents:httpmime:4.1 |http://hc.apache.org/httpcomponents-client | 
+| Apache 2.0 |org.apache.lucene:lucene-core:3.5.0 |http://lucene.apache.org/java/lucene-parent/lucene-core | 
+| BSD |org.ow2.asm:asm:5.0.4| http://asm.objectweb.org/asm| 
+| BSD |org.ow2.asm:asm-all:5.0.1 | http://asm.objectweb.org/asm-all/| 
+| BSD |org.ow2.asm:asm-tree:5.0.3 |http://asm.objectweb.org/asm-tree | 
+| BSD | | | 
+| BSD | | | 
