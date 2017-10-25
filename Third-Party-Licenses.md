@@ -33,5 +33,16 @@
 | BSD |org.ow2.asm:asm:5.0.4| http://asm.objectweb.org/asm| 
 | BSD |org.ow2.asm:asm-all:5.0.1 | http://asm.objectweb.org/asm-all/| 
 | BSD |org.ow2.asm:asm-tree:5.0.3 |http://asm.objectweb.org/asm-tree | 
-| BSD | | | 
-| BSD | | | 
+| BSD style |net.sf.kxml:kxml2:2.3.0 | http://kxml.sourceforge.net| 
+| 3-Clause BSD License |com.google.protobuf:protobuf-java:3.4.0 |https://developers.google.com/protocol-buffers/protobuf-java | 
+| MIT License | com.indeed:java-dogstatsd-client:2.0.5|https://github.com/indeedeng/java-dogstatsd-client |
+| MIT License |org.slf4j:slf4j-api:1.7.10 |http://www.slf4j.org |
+| Bouncy Castle Licence |org.bouncycastle:bcpkix-jdk15on:1.48|http://www.bouncycastle.org/java.html |
+| Bouncy Castle Licence |org.bouncycastle:bcprov-jdk15on:1.48| http://www.bouncycastle.org/java.html|
+| GNU Lesser Public License|com.google.code.findbugs:annotations:3.0.0|http://findbugs.sourceforge.net/ |
+| Unknown license|com.github.kelemen:netbeans-gradle-default-models:1.4.2 | |
+| Unknown license|com.github.kelemen:netbeans-gradle-plugin:1.4.2| |
+| Unknown license|org.gradle:gradle-tooling-api:2.13| |
+| Unknown license|org.jtrim:jtrim-async:1.7.3| |
+| Unknown license|org.jtrim:jtrim-core:1.7.3| |
+| Unknown license|org.jtrim:jtrim-gui| |
