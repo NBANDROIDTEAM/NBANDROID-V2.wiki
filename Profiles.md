@@ -1,4 +1,4 @@
-The name of the active NB profile is passed as gradle commanline property.
+The name of the active NB profile is passed as Gradle command line property.
 ```bash
 -Pandroid.profile=profile_name
 ```
