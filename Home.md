@@ -7,7 +7,8 @@
 [How to run a project in Android Emulator](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-run-a-project-in-Android-Emulator)<br/>
 [How to manage connected Android devices](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-manage-connected-Android-devices)<br/>
 [How to add dependencies](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-add-dependencies)<br/>
-[Android templates](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Android-templates)
+[Android templates](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Android-templates)<br/>
+[Layout preview and Layout code completion](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Layout-preview-and-Layout-code-completion)<br/>
 
 ## Tips and tricks
 [NetBeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
