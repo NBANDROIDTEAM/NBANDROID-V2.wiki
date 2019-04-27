@@ -33,7 +33,18 @@ Add ADB connection over ethernet/wifi:
 ![](https://user-images.githubusercontent.com/22594510/56853284-e3ea4b80-6925-11e9-9722-c364fa0accaf.png)
 
 <br>
-Device/Emulator Shell:
+LogCat:
 <br>
 
-![](https://user-images.githubusercontent.com/22594510/56853295-02504700-6926-11e9-8608-cebe28c45bb7.png)
+![](https://user-images.githubusercontent.com/22594510/56853442-670ca100-6928-11e9-8338-82d76cd1005c.png)
+
+<br>
+<br>
+
+![](https://user-images.githubusercontent.com/22594510/56853455-886d8d00-6928-11e9-9bef-db6f87e819fb.png)
+
+<br>
+Run/Debug Android project. If no device is connected, the emulator starts automatically. Otherwise, a selection window will appear showing the devices on which you want to run/debug the application:
+<br>
+
+![](https://user-images.githubusercontent.com/22594510/56853465-b783fe80-6928-11e9-8780-c86b7f4dc110.png)
