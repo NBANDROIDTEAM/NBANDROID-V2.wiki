@@ -1,6 +1,8 @@
 # Welcome to the NBANDROID-V2 wiki!
 
 ## Step-by-step guides
+[How to install Android SDK](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-install-Android-SDK)<br/>
+
 
 ## Tips and tricks
 [Netbeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
