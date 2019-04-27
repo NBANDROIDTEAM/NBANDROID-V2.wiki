@@ -1,4 +1,15 @@
 # How to install NBANDROID-V2 plugin to Apache NetBeans
+
+Supported versions:
+* Apache NetBeans 10
+* Apache NetBeans 11
+* CoolBeans 2018.12.2
+
+Supported Java versions:
+* Java 10
+* Java 11
+* Java 12
+
 Each version of Apache NetBeans has its implementation version of modules.
 In order not to compile your version of NBANDROID-V2, you need to install a special plugin first.
 It detects the version of your Apache NetBeans and add an update center compatible with your version of Apache Netbeans.
