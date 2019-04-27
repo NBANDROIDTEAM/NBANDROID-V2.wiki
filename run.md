@@ -1,5 +1,5 @@
-# How to run/debug NBANDROID-V2 from NetBeans
-1. Make copy of yours Apache Netbeans folder
+# How to run/debug NBANDROID-V2 from Apache NetBeans
+1. Make copy of yours Apache NetBeans folder
 2. Change `netbeans_default_userdir` and `netbeans_default_cachedir` to custom location in the file etc/netbeans.conf
 ```
 netbeans_default_userdir="/custom/location/user_nb_android"
