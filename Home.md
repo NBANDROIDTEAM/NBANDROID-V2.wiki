@@ -6,7 +6,7 @@
 [How to run a project in Android Emulator](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-run-a-project-in-Android-Emulator)<br/>
 
 ## Tips and tricks
-[Netbeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
+[NetBeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
 
 ## Development
 [How to run/debug NBANDROID-V2 from NetBeans](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/run)<br/>
