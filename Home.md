@@ -3,7 +3,7 @@
 ## Step-by-step guides
 [How to install Android SDK](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-install-Android-SDK)<br/>
 [How to create a new project](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-create-a-new-project)<br/>
-
+[How to run a project in Android Emulator](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-run-a-project-in-Android-Emulator)<br/>
 
 ## Tips and tricks
 [Netbeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
