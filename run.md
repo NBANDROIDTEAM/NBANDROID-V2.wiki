@@ -20,7 +20,7 @@ netbeans_default_cachedir="/custom/location/user_nb_android/var/cache"
                     <plugin>
                         <groupId>org.codehaus.mojo</groupId>
                         <artifactId>nbm-maven-plugin</artifactId>
-                        <version>3.13</version>
+                        <version>${version.nb.plugin}</version>
                         <extensions>true</extensions>
                         <configuration>
                             <netbeansInstallation>FULL_PATH_TO_NB_COPY</netbeansInstallation>
@@ -30,8 +30,9 @@ netbeans_default_cachedir="/custom/location/user_nb_android/var/cache"
                 </plugins>
             </build>
             <properties>
-                <version.nb>RELEASE82</version.nb>
+                <version.nb>RELEASE100</version.nb>
                 <asm.nb>asm-all-5.0.1</asm.nb>
+                <nb.impl>yours_netbeans_build_implementation_version</nb.impl>
             </properties>
         </profile>
         ...
