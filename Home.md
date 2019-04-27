@@ -6,6 +6,7 @@
 [How to create a new project](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-create-a-new-project)<br/>
 [How to run a project in Android Emulator](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-run-a-project-in-Android-Emulator)<br/>
 [How to manage connected Android devices](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-manage-connected-Android-devices)<br/>
+[How to add dependencies](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-add-dependencies)<br/>
 
 ## Tips and tricks
 [NetBeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
