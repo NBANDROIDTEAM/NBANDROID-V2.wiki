@@ -55,6 +55,3 @@ if (project.hasProperty('android.profile') && project.getProperty('android.profi
     }
 ```
 
-***
-
-This feature will be added after merging of the following pull request.
