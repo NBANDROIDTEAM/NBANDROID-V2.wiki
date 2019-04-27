@@ -36,9 +36,22 @@ The first option is to define the Main Activity. Add to requested Activity these
 <br>
 The second option is to select activity before Run. You need to add a parameter to the desired activity:
 <br>
+
 ```xml
   <activity
-   android:exported="true">
+   android:exported="true"></activity>
 ```
+
 <br>
+
 ![](https://user-images.githubusercontent.com/22594510/56847156-d908ca00-68d7-11e9-8f7f-5134e29d4f32.png)
+
+<br>
+<br>
+
+![](https://user-images.githubusercontent.com/22594510/56847115-6697ea00-68d7-11e9-8cc2-c2d62ceb4d48.png)
+
+<br>
+<br>
+
+![](https://user-images.githubusercontent.com/22594510/56847144-b70f4780-68d7-11e9-878d-cc4234a3e63e.png)
