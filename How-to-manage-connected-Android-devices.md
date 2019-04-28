@@ -44,6 +44,12 @@ LogCat:
 ![](https://user-images.githubusercontent.com/22594510/56853455-886d8d00-6928-11e9-9bef-db6f87e819fb.png)
 
 <br>
+Device Shell:
+<br>
+
+![](https://user-images.githubusercontent.com/22594510/56853295-02504700-6926-11e9-8608-cebe28c45bb7.png)
+
+<br>
 Run/Debug Android project. If no device is connected, the emulator starts automatically. Otherwise, a selection window will appear showing the devices on which you want to run/debug the application:
 <br>
 
