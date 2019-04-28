@@ -1,4 +1,5 @@
 # Welcome to the NBANDROID-V2 wiki!
+![](https://user-images.githubusercontent.com/22594510/56859856-dd44ee00-6990-11e9-80e7-3e71b9ea6b03.png)
 
 ## Step-by-step guides
 [How to install NBANDROID-V2 plugin to Apache NetBeans](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-install-NBANDROID-V2-plugin-to-Apache-NetBeans)<br/>
