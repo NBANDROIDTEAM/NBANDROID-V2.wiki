@@ -14,6 +14,9 @@
 ## Tips and tricks
 [NetBeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
 
+## Troubleshooting
+[How to properly report a issue](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-properly-report-a-issue)
+
 ## Development
 [How to run/debug NBANDROID-V2 from NetBeans](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/run)<br/>
 [ActionReference paths](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/ActionReference-paths)<br/>
