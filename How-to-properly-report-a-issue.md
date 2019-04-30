@@ -1,4 +1,9 @@
 # How to properly report a issue
+
+Before you begin, check to see if a plugin update is available. And if does not solve your problem.
+The development of the plugin mainly takes place during the weekend. Therefore, we recommend that you check for updates every Monday.
+
+
 To help you, we need the most accurate description of the problem from you...
 * First, check the IDE log file for any Exceptions:
 <br>
@@ -14,5 +19,7 @@ To help you, we need the most accurate description of the problem from you...
 
 * Please write an description of the steps by which came to the problem
 * It will also help us a screenshot of the project tree and a screenshot of the SDK manager or screenshot of dialog where the problem has occurred.
+
+* What operating system are you using and the Apache NetBeans and Java version.
 
 Thanks!
