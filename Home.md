@@ -14,6 +14,7 @@
 
 ## Tips and tricks
 [NetBeans profiles](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/Profiles)<br/>
+[How to compile your own version of NBANDROID V2](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-compile-your-own-version-of-NBANDROID-V2)<br/>
 
 ## Troubleshooting
 [How to properly report a issue](https://github.com/NBANDROIDTEAM/NBANDROID-V2/wiki/How-to-properly-report-a-issue)
